@@ -1,0 +1,68 @@
+[
+  {
+    "id": "EXP-LINKEDIN-001",
+    "agent": "linkedin",
+    "channel": "linkedin",
+    "hypothesis": "Personal story hook outperforms direct benefit statement",
+    "variable": "linkedin_post_angle",
+    "variants": [
+      "personal_story_hook",
+      "direct_benefit_statement"
+    ],
+    "primary_metric": "impressions",
+    "cycle_hours": 24,
+    "min_samples": 30,
+    "batch_mode": false,
+    "max_variants": 2,
+    "status": "running",
+    "created_at": "2026-03-30T11:31:32.272875+00:00",
+    "data_points": [],
+    "baseline_variant": "personal_story_hook",
+    "result": null,
+    "winner": null
+  },
+  {
+    "id": "EXP-LINKEDIN-002",
+    "agent": "linkedin",
+    "channel": "linkedin",
+    "hypothesis": "Referral CTA with mutual benefit framing drives more engagement than standalone CTA",
+    "variable": "referral_post_cta_style",
+    "variants": [
+      "mutual_benefit_referral",
+      "standalone_referral_cta"
+    ],
+    "primary_metric": "clicks_to_referral_link",
+    "cycle_hours": 24,
+    "min_samples": 30,
+    "batch_mode": false,
+    "max_variants": 2,
+    "status": "running",
+    "created_at": "2026-03-30T11:31:37.516957+00:00",
+    "data_points": [],
+    "baseline_variant": "mutual_benefit_referral",
+    "result": null,
+    "winner": null
+  },
+  {
+    "id": "EXP-LINKEDIN-003",
+    "agent": "linkedin",
+    "channel": "linkedin",
+    "hypothesis": "Soft audit CTA converts better than hard quiz CTA for cold audience",
+    "variable": "cold_audience_cta",
+    "variants": [
+      "free_ops_audit_cta",
+      "three_minute_quiz_cta"
+    ],
+    "primary_metric": "click_through_rate",
+    "cycle_hours": 24,
+    "min_samples": 30,
+    "batch_mode": false,
+    "max_variants": 2,
+    "status": "running",
+    "created_at": "2026-03-30T11:31:44.732043+00:00",
+    "data_points": [],
+    "baseline_variant": "free_ops_audit_cta",
+    "result": null,
+    "winner": null
+  }
+]

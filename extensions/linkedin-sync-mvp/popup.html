@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>OpenClaw LinkedIn Sync Poster</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 360px; margin: 0; padding: 12px; background:#111827; color:#f3f4f6; }
+    h1 { font-size: 16px; margin: 0 0 10px; }
+    .row { margin-bottom: 10px; }
+    select, textarea, button, input[type="checkbox"] { width: 100%; }
+    select, textarea { background:#1f2937; color:#fff; border:1px solid #374151; border-radius:8px; padding:8px; }
+    textarea { min-height: 120px; resize: vertical; }
+    button { background:#2563eb; color:#fff; border:none; border-radius:8px; padding:10px; margin-top:6px; cursor:pointer; }
+    button.secondary { background:#374151; }
+    .inline { display:flex; gap:8px; align-items:center; }
+    .inline label { flex:1; }
+    .status { font-size: 12px; color:#93c5fd; min-height: 16px; }
+    .small { font-size:12px; color:#9ca3af; }
+  </style>
+</head>
+<body>
+  <h1>LinkedIn Sync Poster</h1>
+  <div class="row">
+    <label for="draftSelect">Draft</label>
+    <select id="draftSelect"></select>
+  </div>
+  <div class="row">
+    <textarea id="draftPreview"></textarea>
+  </div>
+  <div class="row inline">
+    <label><input type="checkbox" id="autoPost" /> Auto-post</label>
+    <label><input type="checkbox" id="markPostedAfterPublish" /> Mark posted</label>
+  </div>
+  <div class="row">
+    <button id="insertBtn">Insert Draft</button>
+    <button id="insertPostBtn">Insert + Post</button>
+    <button id="nextQueuedBtn" class="secondary">Use Next Queued Draft</button>
+    <button id="copyBtn" class="secondary">Copy to Clipboard</button>
+  </div>
+  <div class="row">
+    <button id="exportBtn" class="secondary">Export JSON</button>
+    <input type="file" id="importFile" accept="application/json" />
+  </div>
+  <div class="status" id="status"></div>
+  <div class="small">Syncs via chrome.storage.sync across Brave/Chrome profiles in the same sync account/chain.</div>
+  <script src="defaults.js"></script>
+  <script src="storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

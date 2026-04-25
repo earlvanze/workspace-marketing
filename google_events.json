@@ -1,0 +1,374 @@
+{
+  "events": [
+    {
+      "created": "2026-02-08T23:41:46.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "description": "GM! Wealth Wednesday Zoom\n\nRunning Numbers, Negotiating, Building your Team w/Daine Clark\n\nJoin now :)",
+      "end": {
+        "dateTime": "2026-04-01T09:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3541188213031326\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzhvcDQyY2hoNjUxMzBiOWw2Y29qaWI5azZjcWo2YjlwNjBwamdiYTY3MHNqNGhoZzZrcWphZTIyNjhfMjAyNjA0MDFUMTQwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "F2A211B0-5319-4353-9038-F892F05558B2",
+      "id": "_8op42chh65130b9l6cojib9k6cqj6b9p60pjgba670sj4hhg6kqjae2268_20260401T140000Z",
+      "kind": "calendar#event",
+      "location": "https://www.investorsecretnetwork.com/courses/take/wealth-wednesday/texts/71450738-welcome",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-01T08:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_8op42chh65130b9l6cojib9k6cqj6b9p60pjgba670sj4hhg6kqjae2268",
+      "reminders": {
+        "useDefault": true
+      },
+      "start": {
+        "dateTime": "2026-04-01T08:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Wealth Wednesday Bill Predebon - Running Numbers, Negotiating, Building your Team ",
+      "updated": "2026-02-08T23:41:46.515Z"
+    },
+    {
+      "created": "2026-02-09T00:17:55.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "description": "https://us06web.zoom.us/meeting/register/tq-DRrzhQ42N3-I11sV-dQ\n\n  　             　       　\n\n\n----( Video Call )----\nhttps://us06web.zoom.us/meeting/register/tq-DRrzhQ42N3-I11sV-dQ\n---===---",
+      "end": {
+        "dateTime": "2026-04-01T21:30:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3541697152128830\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzZzb2thZDFtNzRxNGFiOW42NG8zMGI5azc0cDQ0YmEyNmQxajJiOWc2OG9rY2dxMjYwb2oyZTFrNmtfMjAyNjA0MDJUMDIwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "71E4694E-7100-492B-B3C1-021FCB011845",
+      "id": "_6sokad1m74q4ab9n64o30b9k74p44ba26d1j2b9g68okcgq260oj2e1k6k_20260402T020000Z",
+      "kind": "calendar#event",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-01T20:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_6sokad1m74q4ab9n64o30b9k74p44ba26d1j2b9g68okcgq260oj2e1k6k",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-01T20:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] ISN Market Expansion Call",
+      "updated": "2026-02-11T22:22:56.064Z"
+    },
+    {
+      "created": "2026-02-08T23:41:52.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "description": "----( Video Call )----\nhttps://www.investorsecretnetwork.com/courses/take/thriving-thursday/texts/71529599-welcome\n---===---",
+      "end": {
+        "dateTime": "2026-04-02T09:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3541188226773310\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzhvcWpnY3BvOG9zamdiOWc2bDFrNmI5azZnczNhYjlvNmNxazZiYTU4cDIzaWNocDhjcjRjY2hqOGtfMjAyNjA0MDJUMTQwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "F5838F98-05CC-4485-835C-EFD929C6F23E",
+      "id": "_8oqjgcpo8osjgb9g6l1k6b9k6gs3ab9o6cqk6ba58p23ichp8cr4cchj8k_20260402T140000Z",
+      "kind": "calendar#event",
+      "location": "https://www.investorsecretnetwork.com/courses/take/thriving-thursday/texts/71529599-welcome",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-02T08:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_8oqjgcpo8osjgb9g6l1k6b9k6gs3ab9o6cqk6ba58p23ichp8cr4cchj8k",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-02T08:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Thriving Thursday w/ Tamara Book",
+      "updated": "2026-02-08T23:41:53.386Z"
+    },
+    {
+      "created": "2026-03-30T22:37:00.000Z",
+      "creator": {
+        "email": "maelirealestateteam@gmail.com"
+      },
+      "description": "Check back here for Zoom link if the weather does not prevail! ",
+      "end": {
+        "dateTime": "2026-04-02T21:30:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3549820515353950\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzYxMWo2ZGhsNjEzNDJiYTI4NTE0NGI5azhjcTQ2YjlvODUwamliOXA4b3I0NGc5aTc0cTQ2Z2EyOGcgNjIyZjAwYjQ5ZTNmODIyMmNlNmVlNmNhM2Y2NjExMWYzOTlhODUzNjRlNmU1MWJiYmIxN2Y4NjFkYzc0YjQ3OUBn",
+      "iCalUID": "0C3650FA-BABB-4C4C-8AA9-9F6BA294CABD",
+      "id": "_611j6dhl61342ba285144b9k8cq46b9o850jib9p8or44g9i74q46ga28g",
+      "kind": "calendar#event",
+      "location": "Salt Lake Community College\n9750 S 300 W, Sandy, UT  84070, United States",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-02T19:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "Tailgate mastermind bring your own chair- if weather does not prevail, then we are going to be doing a Zoom mastermind deep dive on how to run quick analysis iOS",
+      "updated": "2026-03-30T22:37:37.676Z"
+    },
+    {
+      "created": "2026-02-08T23:41:11.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "end": {
+        "dateTime": "2026-04-06T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "etag": "\"3541188143798750\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzZvc2owZ3BsOGdzamliOW04Y3BrMmI5azg0cjNhYjlvNjByajJiOWc4OHBrYWRhMzZsMmowZzlpNjhfMjAyNjA0MDZUMTQwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "690C5D99-6C3A-4A65-8071-0B3E5C5E0A22",
+      "id": "_6osj0gpl8gsjib9m8cpk2b9k84r3ab9o60rj2b9g88pkada36l2j0g9i68_20260406T140000Z",
+      "kind": "calendar#event",
+      "location": "https://www.investorsecretnetwork.com/courses/take/money-monday/texts/71451163-welcome",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-06T08:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "recurringEventId": "_6osj0gpl8gsjib9m8cpk2b9k84r3ab9o60rj2b9g88pkada36l2j0g9i68",
+      "reminders": {
+        "useDefault": true
+      },
+      "start": {
+        "dateTime": "2026-04-06T08:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Money Monday w/Michael Huggins",
+      "updated": "2026-02-08T23:41:11.899Z"
+    },
+    {
+      "created": "2026-02-25T09:23:59.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "end": {
+        "dateTime": "2026-04-06T13:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3544948469516542\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzhwMWpnZTI1OGdvamFiYTI4a3AzNGI5azhvcTNpYjlwODRyM2liOWg3MTIzNGQyNDZnb2tjY2hsOG9fMjAyNjA0MDZUMTgwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "FC88ED15-BE22-4F49-9A69-18D24D41F25F",
+      "id": "_8p1jge258gojaba28kp34b9k8oq3ib9p84r3ib9h71234d246gokcchl8o_20260406T180000Z",
+      "kind": "calendar#event",
+      "location": "https://live.investorsecretnetwork.com",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-06T12:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_8p1jge258gojaba28kp34b9k8oq3ib9p84r3ib9h71234d246gokcchl8o",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-06T12:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Mitch \u0026 Maeli LIVE - Weekly Market News and Updates",
+      "updated": "2026-03-02T17:57:14.758Z"
+    },
+    {
+      "created": "2026-02-08T23:59:03.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "end": {
+        "dateTime": "2026-04-06T17:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3541190288635934\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzZnb2s0ZGhqODhwazZiYTI4Z3FrMmI5azY1MWpjYmExODRyamliOWs2OHJrNmUxZzg0cjRjZ2kxOGdfMjAyNjA0MDZUMjIwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "41B63B3C-BD5A-41C6-AA79-427C80A6FBAD",
+      "id": "_6gok4dhj88pk6ba28gqk2b9k651jcba184rjib9k68rk6e1g84r4cgi18g_20260406T220000Z",
+      "kind": "calendar#event",
+      "location": "https://us02web.zoom.us/j/89800773278?pwd=iQbwI0ZnA5HbBoEhZgYDU0w0HGbs1S.1",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-06T16:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_6gok4dhj88pk6ba28gqk2b9k651jcba184rjib9k68rk6e1g84r4cgi18g",
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-06T16:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Renatus Founder's LIVE",
+      "updated": "2026-02-08T23:59:04.317Z"
+    },
+    {
+      "created": "2026-02-08T23:41:26.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "end": {
+        "dateTime": "2026-04-07T09:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "etag": "\"3541188174095038\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=XzY4cGsyZDFvODRzajBiYTI4Y3NqMmI5azYwc2owYmEyNmtxMzZiOWk4aDM0YWgxazZrc2o2ZTluNmtfMjAyNjA0MDdUMTQwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "23A48A90-BC91-4090-B543-2DFED4593975",
+      "id": "_68pk2d1o84sj0ba28csj2b9k60sj0ba26kq36b9i8h34ah1k6ksj6e9n6k_20260407T140000Z",
+      "kind": "calendar#event",
+      "location": "https://www.investorsecretnetwork.com/courses/take/takeoff-tuesday/texts/71451109-welcome",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-07T08:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "recurringEventId": "_68pk2d1o84sj0ba28csj2b9k60sj0ba26kq36b9i8h34ah1k6ksj6e9n6k",
+      "reminders": {
+        "useDefault": true
+      },
+      "start": {
+        "dateTime": "2026-04-07T08:00:00-06:00",
+        "timeZone": "America/Chicago"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Take-off Tuesday w/ Daine Clark",
+      "updated": "2026-02-08T23:41:27.047Z"
+    },
+    {
+      "created": "2026-02-08T23:59:31.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "description": "----( Video Call )----\nhttps://us06web.zoom.us/j/85618967640?pwd=jksa1dQWl2wJariBFw8Bdo7OU8R8vo.1\n---===---",
+      "end": {
+        "dateTime": "2026-04-07T13:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3542601347902846\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=Xzc0cGplZHBnOHAxajRiOWo2MHE0OGI5azZkMms4YjlvOG9zazhiOW04aDMzMmNxMTc0czNhYzFnNjBfMjAyNjA0MDdUMTgwMDAwWiA2MjJmMDBiNDllM2Y4MjIyY2U2ZWU2Y2EzZjY2MTExZjM5OWE4NTM2NGU2ZTUxYmJiYjE3Zjg2MWRjNzRiNDc5QGc",
+      "iCalUID": "93770FC2-304D-43ED-8F9D-6DF13A985000",
+      "id": "_74pjedpg8p1j4b9j60q48b9k6d2k8b9o8osk8b9m8h332cq174s3ac1g60_20260407T180000Z",
+      "kind": "calendar#event",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "originalStartTime": {
+        "dateTime": "2026-04-07T12:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "recurringEventId": "_74pjedpg8p1j4b9j60q48b9k6d2k8b9o8osk8b9m8h332cq174s3ac1g60",
+      "reminders": {
+        "useDefault": true
+      },
+      "start": {
+        "dateTime": "2026-04-07T12:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "[LIVE] Smile and dial your REI leads with Maeli 📞🤑",
+      "updated": "2026-02-17T03:57:53.951Z"
+    },
+    {
+      "created": "2026-03-26T19:13:46.000Z",
+      "creator": {
+        "email": "mitchanelson@gmail.com"
+      },
+      "description": "----( Video Call )----\nhttps://us02web.zoom.us/j/6703934338?pwd=ZGFoMjQvMEhLVktPN1hpVFVFRTdCQT09\n---===---",
+      "end": {
+        "dateTime": "2026-04-07T19:00:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "etag": "\"3549104853960894\"",
+      "eventType": "default",
+      "htmlLink": "https://www.google.com/calendar/event?eid=Xzg4b2oyZHBvNzUwajJiOW04bDBqY2I5azc0cTQ0YjlvNzRzamNiOXA3MHFrOGUyNDhjcTM2Z2hnOG8gNjIyZjAwYjQ5ZTNmODIyMmNlNmVlNmNhM2Y2NjExMWYzOTlhODUzNjRlNmU1MWJiYmIxN2Y4NjFkYzc0YjQ3OUBn",
+      "iCalUID": "B11789A1-6EA6-494B-8996-985D8DC43B0F",
+      "id": "_88oj2dpo750j2b9m8l0jcb9k74q44b9o74sjcb9p70qk8e248cq36ghg8o",
+      "kind": "calendar#event",
+      "organizer": {
+        "displayName": "ISN //  🌎Global Events",
+        "email": "622f00b49e3f8222ce6ee6ca3f66111f399a85364e6e51bbbb17f861dc74b479@group.calendar.google.com",
+        "self": true
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "sequence": 1,
+      "start": {
+        "dateTime": "2026-04-07T17:30:00-06:00",
+        "timeZone": "America/Denver"
+      },
+      "status": "confirmed",
+      "summary": "Wholesaling Extravaganza!",
+      "updated": "2026-03-26T19:13:46.980Z"
+    }
+  ],
+  "nextPageToken": "Ek0KSxJJCgYI-KbWzgYSPwo9CjtfODhvajJkcG83NTBqMmI5bThsMGpjYjlrNzRxNDRiOW83NHNqY2I5cDcwcWs4ZTI0OGNxMzZnaGc4b8A-AQ=="
+}

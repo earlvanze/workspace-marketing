@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "OpenClaw LinkedIn Sync Poster",
+  "version": "0.1.0",
+  "description": "Synced LinkedIn draft inserter/poster for Brave/Chrome using chrome.storage.sync.",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["https://www.linkedin.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "OpenClaw LinkedIn Sync Poster",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/*"],
+      "js": ["defaults.js", "storage.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "EXP-LINKEDIN-001",
+    "variable": "linkedin_post_angle",
+    "variants": [
+      "personal_story_hook",
+      "direct_benefit_statement"
+    ],
+    "current_variant_idx": 0
+  },
+  {
+    "id": "EXP-LINKEDIN-002",
+    "variable": "referral_post_cta_style",
+    "variants": [
+      "mutual_benefit_referral",
+      "standalone_referral_cta"
+    ],
+    "current_variant_idx": 0
+  },
+  {
+    "id": "EXP-LINKEDIN-003",
+    "variable": "cold_audience_cta",
+    "variants": [
+      "free_ops_audit_cta",
+      "three_minute_quiz_cta"
+    ],
+    "current_variant_idx": 0
+  }
+]
